@@ -22,6 +22,12 @@ const education = [
         url: 'https://drive.google.com/file/d/18oQv8AeMSad8s5z3bAmJRGk3RS-ALAJf/view?usp=sharing',
     },
     {
+        title: 'AI Leadership',
+        org: 'OpenAI Academy',
+        logo: '/images/about-openai.png',
+        url: 'https://oaiacademy.credential.net/8314b861-da71-420e-9db7-1490d919b98a?key=d061c8515c893fc3327954a4bacbaa84376e8188be28d82f250371440ee60a90',
+    },
+    {
         title: 'Agents and Workflows',
         org: 'OpenAI Academy',
         logo: '/images/about-openai.png',
